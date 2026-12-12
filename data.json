@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:51:06.621Z",
+  "lastUpdated": "2026-12-12T02:28:52.793Z",
   "summary": {
     "TAP GMV Total": {
       "valor": "5247195.1",
@@ -249,7 +249,7 @@
   "agents": {
     "SEBASTIAO": {
       "status": "done",
-      "lastRun": "2026-11-21T14:30:05.815Z",
+      "lastRun": "2026-12-05T14:52:27.671Z",
       "model": "sonnet"
     },
     "JERONIMO": {
@@ -259,7 +259,7 @@
     },
     "OSVALDO": {
       "status": "done",
-      "lastRun": "2026-11-21T14:30:05.815Z",
+      "lastRun": "2026-12-05T14:52:27.671Z",
       "model": "opus"
     },
     "VALDIR": {
@@ -279,12 +279,12 @@
     },
     "GERALDO": {
       "status": "done",
-      "lastRun": "2026-11-21T14:30:05.815Z",
+      "lastRun": "2026-12-05T14:52:27.671Z",
       "model": "opus"
     },
     "HUGO": {
       "status": "done",
-      "lastRun": "2026-11-21T14:30:05.815Z",
+      "lastRun": "2026-12-05T14:52:27.671Z",
       "model": "gemini"
     },
     "CHICO": {
